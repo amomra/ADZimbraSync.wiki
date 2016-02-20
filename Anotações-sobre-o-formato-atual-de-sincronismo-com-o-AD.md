@@ -1,5 +1,3 @@
-# Anotações sobre o formato atual de sincronismo com o AD
-
 * O Zimbra já conta com uma forma de sincronismo com o AD:
   * As contas são lidas do AD e inclusas no Zimbra caso elas não existirem
   * As contas já existentes não são atualizadas caso haja mudança no AD
