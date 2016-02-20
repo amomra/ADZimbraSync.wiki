@@ -1,5 +1,3 @@
-# Anotações sobre o desenvolvimento
-
 * As senhas dos usuários são armazenados no atributo `unicodePwd` no AD
   * Este atributo nunca é retornado em uma _query_ do LDAP
   * Ele só pode ser alterado por uma conexão SSL/TLS de 128 bits (http://msdn.microsoft.com/en-us/library/cc223248.aspx)
